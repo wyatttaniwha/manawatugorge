@@ -25,9 +25,9 @@
     .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}.card{background:var(--white);border:1px solid var(--line);padding:22px;border-radius:6px}.card p{color:var(--muted);margin-bottom:0}
     .timeline{border-left:2px solid #b8c8bb;margin:26px 0 0 8px;padding-left:26px}.event{position:relative;padding:0 0 25px}.event:before{content:"";position:absolute;left:-33px;top:8px;width:12px;height:12px;background:var(--gold);border:3px solid var(--paper);border-radius:50%}.year{font-weight:800;color:#28604d;letter-spacing:.04em}
     .list{padding-left:20px}.list li{margin:9px 0}.pill{display:inline-block;background:var(--soft);padding:4px 9px;border-radius:99px;font-size:.78rem;font-weight:700;color:#315747;margin:3px 4px 3px 0}
-    .callout{background:var(--green);color:#f6f5ec;padding:30px;border-radius:6px}.callout p{color:#dce7de}.callout a{color:#f1d49e}
+    .media-link{display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--white);border:1px solid var(--line);padding:20px 22px;border-radius:6px;text-decoration:none;font-weight:750}.media-link span{display:block;color:var(--muted);font-weight:400;font-size:.92rem}.media-link strong{color:var(--green)}.media-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:22px}.callout{background:var(--green);color:#f6f5ec;padding:30px;border-radius:6px}.callout p{color:#dce7de}.callout a{color:#f1d49e}
     footer{background:#102b27;color:#dce7de;padding:28px 0;font-size:.9rem}footer a{color:#f1d49e}
-    @media(max-width:760px){.grid{grid-template-columns:1fr}.hero{padding:65px 0}.navlinks{gap:11px}.wrap{width:min(100% - 28px,1120px)}}
+    @media(max-width:760px){.grid,.media-grid{grid-template-columns:1fr}.hero{padding:65px 0}.navlinks{gap:11px}.wrap{width:min(100% - 28px,1120px)}}
   </style>
 </head>
 <body>
@@ -35,7 +35,7 @@
   <div class="wrap nav">
     <div class="brand">MANAWATŪ GORGE · PUBLIC RECORD</div>
     <nav class="navlinks" aria-label="Main navigation">
-      <a href="#issues">Issues</a><a href="#timeline">Timeline</a><a href="#restoration">Restoration</a><a href="#evidence">Evidence</a><a href="#contact">Contribute</a>
+      <a href="#issues">Issues</a><a href="#timeline">Timeline</a><a href="#restoration">Restoration</a><a href="#media">Photos & video</a><a href="#evidence">Evidence</a><a href="#contact">Contribute</a>
     </nav>
   </div>
 </header>
@@ -90,6 +90,21 @@
       <li>Costs, materials, transport and other out-of-pocket or in-kind contributions, clearly separated from verified expenditure.</li>
     </ul>
     <p><strong>Principle:</strong> recognise the work accurately, distinguish estimates from documented totals, and preserve the underlying records.</p>
+  </section>
+
+
+  <section class="section" id="media">
+    <h2>Photographs, field footage and community media</h2>
+    <p>Photographs and short-form video are an important part of the Manawatū Gorge record. The project’s Facebook media archive is linked here as a source for visual material documenting the landscape, restoration activity, field observations and community kaupapa.</p>
+    <div class="media-grid">
+      <a class="media-link" href="https://www.facebook.com/profile.php?id=61564079114488&amp;sk=photos" target="_blank" rel="noopener noreferrer">
+        <div><strong>Open the photo archive ↗</strong><span>Photographs, places, restoration work and visual records on Facebook.</span></div>
+      </a>
+      <a class="media-link" href="https://www.facebook.com/profile.php?id=61564079114488&amp;sk=reels_tab" target="_blank" rel="noopener noreferrer">
+        <div><strong>Watch videos and Reels ↗</strong><span>Short videos, field footage and community media on Facebook.</span></div>
+      </a>
+    </div>
+    <div class="notice"><strong>Using media as evidence:</strong> Facebook links are provided as the original source locations. For the permanent evidence archive, retain original files where possible and record the date, creator, location, description and permission status. Social-media content may require a Facebook login and can change or be removed. Individual post links or original image/video files are needed to display specific items directly on this website.</div>
   </section>
 
   <section class="section" id="evidence">
