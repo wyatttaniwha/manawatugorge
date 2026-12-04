@@ -1,0 +1,4496 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="1EKy966NF3iYNabE59FftwF1w5oyoSx09">
+	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
+	<name>Manwatu Gorge  and Tararua catchment RPP Dataset</name>
+	<Schema name="__managed_schema" id="__managed_schema">
+		<SimpleField type="int" name="1D813A4A0C396141A582">
+			<displayName>Accuracy (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="05CE2896F53961437E22">
+			<displayName>Accuracy (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="1819DD398E39614433B7">
+			<displayName>Accuracy (m)</displayName>
+		</SimpleField>
+		<SimpleField type="int" name="140C5BA1E6396144DB11">
+			<displayName>Accuracy (m)</displayName>
+		</SimpleField>
+	</Schema>
+	<StyleMap id="__managed_style_1E0E65274043745F7448">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1E0E65274043745F7448_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1E0E65274043745F7448_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_1EB62AA56F43745F748C_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.53968</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1EB62AA56F43745F748C_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.69312</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_1EB62AA56F43745F748C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1EB62AA56F43745F748C_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1EB62AA56F43745F748C_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0195E3F71D43745F742F_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.53968</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_03C01BDEE543745F7441_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=f57c00&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.53968</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_03C01BDEE543745F7441_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=f57c00&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.69312</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_009EAC7F3543745F7448_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=7b1fa2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.53968</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_009EAC7F3543745F7448_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=7b1fa2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.69312</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_07C96F832243745F748C_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=7b1fa2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.53968</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_07C96F832243745F748C_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=7b1fa2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.69312</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0EAB3B3DE843745F7453_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.8</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=bdbdbd&amp;id=2370&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.53968</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_07C96F832243745F748C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_07C96F832243745F748C_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_07C96F832243745F748C_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0EAB3B3DE843745F7453_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.5</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=bdbdbd&amp;id=2370&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.69312</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0EAB3B3DE843745F7453">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0EAB3B3DE843745F7453_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0EAB3B3DE843745F7453_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_08F189224443745F7449">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_08F189224443745F7449_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_08F189224443745F7449_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_1E21866EE843745F7450_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.53968</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_031B4A855043745F7436_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.53968</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_031B4A855043745F7436_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.69312</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0A1BE0D64343745F7454_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.69312</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_045AD68DA243745F7450_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>2.4</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.53968</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_045AD68DA243745F7450">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_045AD68DA243745F7450_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_045AD68DA243745F7450_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_17BAC8943043745F7444_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.53968</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_17BAC8943043745F7444_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.69312</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1E21866EE843745F7450_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.69312</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0A1BE0D64343745F7454_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>2.4</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.53968</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_17BAC8943043745F7444">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_17BAC8943043745F7444_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_17BAC8943043745F7444_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_244479C46043745F7430_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0195E3F71D43745F742F">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0195E3F71D43745F742F_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0195E3F71D43745F742F_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_088A71398A43745F744C_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>2.4</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_06176797BC43745F7439_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>2.4</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_244479C46043745F7430_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0C2202BE2E43745F7434_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>2.4</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2127&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.53968</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_079326CB7643745F7438_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_00D654385643745F744B_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_00D654385643745F744B_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_12925B227843745F7438_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_03633D4C1343745F7437_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>2.4</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2127&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_060D4B517943745F7444_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=7b1fa2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_03633D4C1343745F7437">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_03633D4C1343745F7437_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_03633D4C1343745F7437_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_03CF69DCF643745F744F_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=7b1fa2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_031B4A855043745F7436">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_031B4A855043745F7436_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_031B4A855043745F7436_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_060D4B517943745F7444">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_060D4B517943745F7444_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_060D4B517943745F7444_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_03CF69DCF643745F744F">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_03CF69DCF643745F744F_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_03CF69DCF643745F744F_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_03CF69DCF643745F744F_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=7b1fa2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_1E21866EE843745F7450">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1E21866EE843745F7450_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1E21866EE843745F7450_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_079326CB7643745F7438_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_079326CB7643745F7438">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_079326CB7643745F7438_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_079326CB7643745F7438_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_088A71398A43745F744C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_088A71398A43745F744C_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_088A71398A43745F744C_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_107B930F8343745F7454_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.8</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=bdbdbd&amp;id=2370&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_244479C46043745F7430">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_244479C46043745F7430_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_244479C46043745F7430_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_06DB68DD4743745F742E_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_107B930F8343745F7454">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_107B930F8343745F7454_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_107B930F8343745F7454_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_07D18FDFC243745F7456_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.8</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2370&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0C2202BE2E43745F7434">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_00D654385643745F744B">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_00D654385643745F744B_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_00D654385643745F744B_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_06176797BC43745F7439_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_07D18FDFC243745F7456_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.5</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2370&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_07D18FDFC243745F7456">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_07D18FDFC243745F7456_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_07D18FDFC243745F7456_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_03C01BDEE543745F7441">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_03C01BDEE543745F7441_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_03C01BDEE543745F7441_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_009EAC7F3543745F7448">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_009EAC7F3543745F7448_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_009EAC7F3543745F7448_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_0715491D0543745F742C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0715491D0543745F742C_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0715491D0543745F742C_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0715491D0543745F742C_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_12925B227843745F7438">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_12925B227843745F7438_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_12925B227843745F7438_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0195E3F71D43745F742F_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.69312</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_08F189224443745F7449_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.8</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2370&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.53968</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_045AD68DA243745F7450_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.69312</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0715491D0543745F742C_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_060D4B517943745F7444_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=7b1fa2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0D96FE33CB43745F7430_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0D96FE33CB43745F7430">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0D96FE33CB43745F7430_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0D96FE33CB43745F7430_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_14319B918543745F7430_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0D96FE33CB43745F7430_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_14319B918543745F7430">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_14319B918543745F7430_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_14319B918543745F7430_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_12925B227843745F7438_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0C9F91C36343745F7428">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0C9F91C36343745F7428_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0C9F91C36343745F7428_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_03633D4C1343745F7437_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2127&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_08F189224443745F7449_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.5</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=388e3c&amp;id=2370&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.69312</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0C9F91C36343745F7428_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=f57c00&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_14319B918543745F7430_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_088A71398A43745F744C_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1E0E65274043745F7448_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_06176797BC43745F7439">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_06176797BC43745F7439_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_06176797BC43745F7439_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_1E0E65274043745F7448_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0C2202BE2E43745F7434_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2127&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>1.69312</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_107B930F8343745F7454_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.5</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=bdbdbd&amp;id=2370&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_06DB68DD4743745F742E_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=ffee58&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.1746</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0A1BE0D64343745F7454">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0A1BE0D64343745F7454_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0A1BE0D64343745F7454_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0C9F91C36343745F7428_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=f57c00&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.1164</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_06DB68DD4743745F742E">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_06DB68DD4743745F742E_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_06DB68DD4743745F742E_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0614A4DB6A396141A582">
+		<name>bridge initial assessment </name>
+		<LookAt>
+			<longitude>175.8180181477871</longitude>
+			<latitude>-40.33315485610532</latitude>
+			<altitude>71.01647180889343</altitude>
+			<heading>331.6036581959349</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>777.4678168473475</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_06DB68DD4743745F742E</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="1D813A4A0C396141A582">0</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.8179029590792,-40.33273487113164,63.48084830825113</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CB06C75DB39614279C9">
+		<name>rockfall etc</name>
+		<LookAt>
+			<longitude>175.8184691126006</longitude>
+			<latitude>-40.33246482005101</latitude>
+			<altitude>71.47806589016848</altitude>
+			<heading>331.6034091952216</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>828.1601933798811</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_06DB68DD4743745F742E</styleUrl>
+		<Point>
+			<coordinates>175.8184691126006,-40.33246482005101,71.47806589016848</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C857540823961437E21">
+		<name>stability assessment </name>
+		<LookAt>
+			<longitude>175.8173950473643</longitude>
+			<latitude>-40.33063031509752</latitude>
+			<altitude>89.51013113147826</altitude>
+			<heading>359.999817590863</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00009486010043</gx:fovy>
+			<range>976.8556185204943</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_06DB68DD4743745F742E</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="05CE2896F53961437E22">0</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.8180811180049,-40.33004073257767,63.69716267583451</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08ACBD9F1B39614433B7">
+		<name>further rockfall and stability assesment</name>
+		<LookAt>
+			<longitude>175.8155194422118</longitude>
+			<latitude>-40.31992892349172</latitude>
+			<altitude>54.54743745632278</altitude>
+			<heading>-0.0001874730547869269</heading>
+			<tilt>25.59234196593637</tilt>
+			<gx:fovy>30.00009486010043</gx:fovy>
+			<range>2718.80546069413</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_06DB68DD4743745F742E</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="1819DD398E39614433B7">0</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.8149660564608,-40.3173981319547,55.72606549721731</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0677E51582396144DB11">
+		<name>landslide rockfall and stability assess</name>
+		<LookAt>
+			<longitude>175.784362804119</longitude>
+			<latitude>-40.31392127473177</latitude>
+			<altitude>199.9388376576638</altitude>
+			<heading>-0.0001874487093100899</heading>
+			<tilt>25.60110693826492</tilt>
+			<gx:fovy>30.00009486010043</gx:fovy>
+			<range>4976.057770361658</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_06DB68DD4743745F742E</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#__managed_schema">
+				<SimpleData name="140C5BA1E6396144DB11">0</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.7830318280125,-40.31217208219449,100.7172913716514</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06B68A766D3F100DF270">
+		<name>suspected illegal mining</name>
+		<LookAt>
+			<longitude>175.798743186435</longitude>
+			<latitude>-40.31870132937728</latitude>
+			<altitude>93.89438383141893</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>191.2431005477265</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_06176797BC43745F7439</styleUrl>
+		<Point>
+			<coordinates>175.7992828381311,-40.31844675172617,74.77300032005213</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="01995497B73F100ED843">
+		<name>illegal interferance mining</name>
+		<LookAt>
+			<longitude>175.7930172953071</longitude>
+			<latitude>-40.31698924430545</latitude>
+			<altitude>89.32355583638356</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>156.4644753244102</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_088A71398A43745F744C</styleUrl>
+		<Point>
+			<coordinates>175.7928190362293,-40.31713933901009,109.6674139729691</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E7458F20E3F101006D8">
+		<name>Untitled placemark</name>
+		<LookAt>
+			<longitude>175.7984592912267</longitude>
+			<latitude>-40.31917097172533</latitude>
+			<altitude>130.89379047881</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>468.9430040960724</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.7989377466442,-40.31896033884506,121.7730922147589</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AABAB66D93F10129146">
+		<name>illegal mining</name>
+		<LookAt>
+			<longitude>175.7913160694803</longitude>
+			<latitude>-40.31404187287318</latitude>
+			<altitude>55.29129728034969</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>546.7902096833132</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.7905118990236,-40.31389264981137,71.80108397094914</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09E5E4F4623F1013786B">
+		<name>google earth helping disguise the evidence?</name>
+		<LookAt>
+			<longitude>175.7847114951241</longitude>
+			<latitude>-40.3110184065546</latitude>
+			<altitude>73.91063922206926</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1620.57644928951</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.789084147489,-40.31358865412203,76.3571763092353</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="030A8931BB3F101486DB">
+		<name>Deforrestation and mining</name>
+		<LookAt>
+			<longitude>175.7694329181386</longitude>
+			<latitude>-40.30958016798975</latitude>
+			<altitude>116.7973753646116</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>3744.782478062552</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.7731489252438,-40.31572863176988,177.6595295738124</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0047632C5C3F1017A7F4">
+		<name>mining activity</name>
+		<LookAt>
+			<longitude>175.8119947672387</longitude>
+			<latitude>-40.31674827148319</latitude>
+			<altitude>72.03561612119218</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>555.484405334355</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8114082129486,-40.31685103549503,92.8754774601515</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0224FFBB083F1018F786">
+		<name>Mass Stockpiling of STOLEN STONES</name>
+		<LookAt>
+			<longitude>175.8319372832565</longitude>
+			<latitude>-40.33756174316163</latitude>
+			<altitude>59.75581313544983</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>726.3037298126437</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8314593561404,-40.33734960512304,63.76926469750515</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09666A04173F101A306F">
+		<name>WILLOW INFESTATION</name>
+		<LookAt>
+			<longitude>175.83384203256</longitude>
+			<latitude>-40.3368137165716</latitude>
+			<altitude>58.99778746939</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>294.0990749097546</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8335384270858,-40.33717132824016,56.83869465622086</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00B35EDEC43F101D18DB">
+		<name>DEAD SEWAGE CONTAMINATED FROM TREATMENT PLANT</name>
+		<LookAt>
+			<longitude>175.8289121255306</longitude>
+			<latitude>-40.33878075667902</latitude>
+			<altitude>61.83310922122882</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>2468.079647280683</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8227668672768,-40.33866311280586,65.38486342701741</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C4B9B578A3F101EF03B">
+		<name>QUARRY AND ILLEGAL FLOW DIVERSION</name>
+		<LookAt>
+			<longitude>175.8259217399065</longitude>
+			<latitude>-40.34626170139231</latitude>
+			<altitude>46.19250560782908</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>2739.018737806182</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8278441608423,-40.34914415368101,43.74990955427</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="068C17DA293F10205573">
+		<name>NATIVE DEFORRESTATION</name>
+		<LookAt>
+			<longitude>175.8126434827477</longitude>
+			<latitude>-40.36604237820467</latitude>
+			<altitude>75.62944802080108</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>762.564574103817</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8136190920262,-40.36626466913071,73.3073964093919</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03481F43193F1020F146">
+		<name>GRAVEL EXTRACTION FLOW DIVERSION</name>
+		<LookAt>
+			<longitude>175.8129116505125</longitude>
+			<latitude>-40.36461538216525</latitude>
+			<altitude>73.01186252794386</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>442.2543692748877</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.814028455131,-40.36515681500298,68.99398837182028</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04E866CD683F10220BAE">
+		<name>GRAVEL FLOW DIV</name>
+		<LookAt>
+			<longitude>175.8078509636289</longitude>
+			<latitude>-40.36360555703979</latitude>
+			<altitude>99.97890116116793</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1294.795542973297</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.812220282203,-40.36401350275991,74.63637514657746</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0955DE47FF3F102310BC">
+		<name>ILLEGAL DUMPING AND NATIVE DEFORREST</name>
+		<LookAt>
+			<longitude>175.8078437035942</longitude>
+			<latitude>-40.36197641870888</latitude>
+			<altitude>92.13236986126397</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>114.3322467970211</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8079972214049,-40.36206360193101,87.60200491714781</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0FE38720743F10241BE3">
+		<name>GRAVEL FLOW DIVERSION</name>
+		<LookAt>
+			<longitude>175.8256915513728</longitude>
+			<latitude>-40.36707806191843</latitude>
+			<altitude>59.89253668923271</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1892.112038512132</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8292641872627,-40.36815109788572,60.80880304648711</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0DFC4A05873F1024D1CF">
+		<name>GRAVEL</name>
+		<LookAt>
+			<longitude>175.8327111318239</longitude>
+			<latitude>-40.36661268660331</latitude>
+			<altitude>57.62547116666698</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1680.392270613229</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8343121805531,-40.36598464600777,57.27481298522697</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0544AF6D283F10253A36">
+		<name>FLOW DIVERSION</name>
+		<LookAt>
+			<longitude>175.8340013598296</longitude>
+			<latitude>-40.37270529013718</latitude>
+			<altitude>63.88840373456927</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>2259.715995769075</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8343662502452,-40.37327864114446,64.036694924892</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A7F48DAFA3F1025CCF6">
+		<name>GRAVEL</name>
+		<LookAt>
+			<longitude>175.8636525271926</longitude>
+			<latitude>-40.38675892050549</latitude>
+			<altitude>72.08463450020574</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>353.1420391828215</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8631905516775,-40.38685937962929,72.08458388550068</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="026A575A003F1026B594">
+		<name>DEFORREST</name>
+		<LookAt>
+			<longitude>175.8903858989637</longitude>
+			<latitude>-40.38475368417233</latitude>
+			<altitude>79.43166145753631</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>845.6791209215592</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8908030300652,-40.38518210006912,78.27422382544472</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07FA567ACE3F1029DE99">
+		<name>DEFORRESTATION</name>
+		<LookAt>
+			<longitude>175.7648499451009</longitude>
+			<latitude>-40.3112581097982</latitude>
+			<altitude>78.08207917136265</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>574.4435425450501</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.7652515102778,-40.31134346050695,80.29813276692811</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07A75863203F102BB158">
+		<name>CONES</name>
+		<LookAt>
+			<longitude>175.8176242881705</longitude>
+			<latitude>-40.33402627952456</latitude>
+			<altitude>68.36349822570885</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1018.323217797443</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8173495171359,-40.33480645775542,69.32922015057645</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0CD11FEC1D3F102C2B0F">
+		<name>BARRIER STEEL</name>
+		<LookAt>
+			<longitude>175.8176242881705</longitude>
+			<latitude>-40.33402627952456</latitude>
+			<altitude>68.36349822570885</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1018.323217797443</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8178634071992,-40.33286503184256,64.78663684863294</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0F1595A3103F102D013C">
+		<name>SEDIMENT CONTAMINATION FROM QUARRY</name>
+		<LookAt>
+			<longitude>175.818224486755</longitude>
+			<latitude>-40.33068450889011</latitude>
+			<altitude>53.56179980149418</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1033.124896300578</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8188258297751,-40.3315399813367,65.97377654742576</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0088C939D73F102D9371">
+		<name>BOUNDARY FENCE BROKEN</name>
+		<LookAt>
+			<longitude>175.8161047365849</longitude>
+			<latitude>-40.33141573466345</latitude>
+			<altitude>87.78766669313669</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>1810.88975726132</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8199639647355,-40.32981976788469,93.7214961720272</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="01DFADAF2D3F106DA841">
+		<name>TREATMENT</name>
+		<LookAt>
+			<longitude>175.8508929549092</longitude>
+			<latitude>-40.34155455514862</latitude>
+			<altitude>60.9457516977085</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>825.3163019384374</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8527140497672,-40.34106969190199,66.38125677669363</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A0A494D963F106E587C">
+		<name>TRESPASSED FROM ANCESTRAL LANDS</name>
+		<LookAt>
+			<longitude>175.8149350213966</longitude>
+			<latitude>-40.33486375296728</latitude>
+			<altitude>61.28964339941764</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>1258.008706242254</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0D96FE33CB43745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8152468712396,-40.33572360051215,59.99642830068442</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05A888B62A3F106F90C1">
+		<name>BARRIERS MOVED</name>
+		<LookAt>
+			<longitude>175.8160666028863</longitude>
+			<latitude>-40.33143541488087</latitude>
+			<altitude>87.32762403129651</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>1231.970712990296</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0D96FE33CB43745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8179326486725,-40.33052223979021,63.30082227079642</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="054E3EB4143F1070A599">
+		<name>2017 CLOSURE BARRIER</name>
+		<description><![CDATA[<div>has been initial measure and was left smashed down for 5 yrs b4 we resurected multiple times<br></div><div><br></div>]]></description>
+		<LookAt>
+			<longitude>175.8168184850233</longitude>
+			<latitude>-40.32454590790791</latitude>
+			<altitude>51.25217090943464</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>185.0373099079479</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0715491D0543745F742C</styleUrl>
+		<Point>
+			<coordinates>175.8181752933325,-40.32708181590836,62.19379003378963</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0BD10CAAD73F146CBEE4">
+		<name>quarry needs oversight</name>
+		<LookAt>
+			<longitude>175.8208277775171</longitude>
+			<latitude>-40.3828000037284</latitude>
+			<altitude>76.10244048583765</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>611.1677997578226</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.823843609393,-40.38313991260135,75.17540376949032</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02AE3C01653F146DDED9">
+		<name>gravel breach?</name>
+		<LookAt>
+			<longitude>175.8126423692134</longitude>
+			<latitude>-40.38822139620613</latitude>
+			<altitude>80.10851334511612</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>823.3250680222409</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8136234099176,-40.38950365597385,79.20504197618133</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B7F7730FA3F147094F9">
+		<name>quarrry</name>
+		<LookAt>
+			<longitude>175.7974426132781</longitude>
+			<latitude>-40.43862668869252</latitude>
+			<altitude>83.92172352288352</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>1817.268974288309</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8026418948202,-40.43814896297531,92.07357341271545</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09A863E7CD3F1476D390">
+		<name>834 mangaone valley road </name>
+		<LookAt>
+			<longitude>175.8189855408103</longitude>
+			<latitude>-40.60192547893302</latitude>
+			<altitude>144.5471468872023</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>687.881574381172</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8198752533729,-40.60212399680901,145.0139220984315</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D739AC0F13F14794BBB">
+		<name>mangaone stream major tributary</name>
+		<LookAt>
+			<longitude>175.8128639533156</longitude>
+			<latitude>-40.62390245992439</latitude>
+			<altitude>207.9115421937429</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>1440.770288790663</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8156354519782,-40.62425879914374,174.5509197661565</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="006984D4203F147B2E5F">
+		<name>?</name>
+		<LookAt>
+			<longitude>175.5268151999332</longitude>
+			<latitude>-40.57949284268437</latitude>
+			<altitude>502.2805274599195</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>23006.1207252997</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.4654596969918,-40.61380674940107,485.7305403789982</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05F1934ACD3F147C2E60">
+		<name>very dry bed</name>
+		<LookAt>
+			<longitude>175.4829143823064</longitude>
+			<latitude>-40.61605580283529</latitude>
+			<altitude>348.1783677058807</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>559.4728993425815</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.4819679127437,-40.61693268159067,348.9039404676719</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05E8AAF8503F147D1CE9">
+		<name>damnation</name>
+		<LookAt>
+			<longitude>175.4783134155075</longitude>
+			<latitude>-40.62554790445196</latitude>
+			<altitude>359.0128651987793</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>292.4938407332957</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.4791004975588,-40.62610341560605,362.8976791010508</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B7120A7643F147EF52C">
+		<name>defforestation</name>
+		<LookAt>
+			<longitude>175.5938376131228</longitude>
+			<latitude>-40.71992276220879</latitude>
+			<altitude>398.7374828753167</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>2430.645228423528</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.5925933977962,-40.72281677219581,455.589513001839</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A4F75CD1B3F148055EE">
+		<name>turitea windfarm</name>
+		<LookAt>
+			<longitude>175.7028804173258</longitude>
+			<latitude>-40.49449583003237</latitude>
+			<altitude>254.4806428271945</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>68384.57164851017</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.6818772543617,-40.41614158787574,304.6396003269885</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="01428D35F43F1482332E">
+		<name>mass biodiversity loss erosion and lime extraction</name>
+		<LookAt>
+			<longitude>175.8219213253845</longitude>
+			<latitude>-40.3334278641327</latitude>
+			<altitude>215.3064726117326</altitude>
+			<heading>331.6012204626371</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876122</gx:fovy>
+			<range>633.6839567870629</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_07D18FDFC243745F7456</styleUrl>
+		<Point>
+			<coordinates>175.8236905244035,-40.33325291693482,275.6276944236211</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09CD8947983F1484165B">
+		<name>2022 judderbars </name>
+		<LookAt>
+			<longitude>175.8173103206856</longitude>
+			<latitude>-40.33163758050648</latitude>
+			<altitude>63.01372450077823</altitude>
+			<heading>331.60428162069</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876122</gx:fovy>
+			<range>121.8986436408159</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_107B930F8343745F7454</styleUrl>
+		<Point>
+			<coordinates>175.8174465457849,-40.33166295455515,58.53838117722932</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A18EE47123F148ABCAB">
+		<name>mass gravel and habitat loss from diversion</name>
+		<LookAt>
+			<longitude>175.7577359854494</longitude>
+			<latitude>-40.29943763915105</latitude>
+			<altitude>59.17410955274821</altitude>
+			<heading>331.6183973292322</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>3564.322060288978</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_079326CB7643745F7438</styleUrl>
+		<Point>
+			<coordinates>175.7605694945304,-40.30311413343609,56.53676154483942</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0589F4D4013F148BAAC9">
+		<name>whangai range </name>
+		<description><![CDATA[<div>watershed&nbsp;</div>]]></description>
+		<LookAt>
+			<longitude>175.7752246435632</longitude>
+			<latitude>-40.30402553874776</latitude>
+			<altitude>142.7117575307431</altitude>
+			<heading>331.6092131905098</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>2671.360914804682</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03CF69DCF643745F744F</styleUrl>
+		<Point>
+			<coordinates>175.7857416487342,-40.29576283519958,269.971292162736</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02B2BF4CF03F148DD74F">
+		<name>whangai range</name>
+		<LookAt>
+			<longitude>175.8271362828691</longitude>
+			<latitude>-40.30909167305987</latitude>
+			<altitude>292.0439373799469</altitude>
+			<heading>331.5789508223459</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>3281.125913538854</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_060D4B517943745F7444</styleUrl>
+		<Point>
+			<coordinates>175.8206168209191,-40.31072496589143,340.4828407476335</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06032BC1BB3F148E304C">
+		<name>whangai range</name>
+		<LookAt>
+			<longitude>175.8271362828691</longitude>
+			<latitude>-40.30909167305987</latitude>
+			<altitude>292.0439373799469</altitude>
+			<heading>331.5789508223459</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>3281.125913538854</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_060D4B517943745F7444</styleUrl>
+		<Point>
+			<coordinates>175.8216789976368,-40.31906628056456,241.6062525309515</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="08AE2401EC3F148ECC90">
+		<name>massive habitat and water loss</name>
+		<LookAt>
+			<longitude>175.838928895856</longitude>
+			<latitude>-40.32762689344173</latitude>
+			<altitude>87.89631375552227</altitude>
+			<heading>331.5712961501685</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>3485.273096174933</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_060D4B517943745F7444</styleUrl>
+		<Point>
+			<coordinates>175.8433011500267,-40.32697568879329,83.31370040107063</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03218026273F149366AC">
+		<name>assess</name>
+		<LookAt>
+			<longitude>175.7061692581796</longitude>
+			<latitude>-40.32445504422443</latitude>
+			<altitude>38.72994169162648</altitude>
+			<heading>331.6234518151927</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>1586.699699223682</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C9F91C36343745F7428</styleUrl>
+		<Point>
+			<coordinates>175.7075826936772,-40.32618294710954,38.7301170967107</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07E9003B583F149414FC">
+		<name>farm diverting</name>
+		<LookAt>
+			<longitude>175.7134499543196</longitude>
+			<latitude>-40.32839281542945</latitude>
+			<altitude>37.4946263212857</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>1587.93497255916</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C9F91C36343745F7428</styleUrl>
+		<Point>
+			<coordinates>175.7190657418575,-40.3292435417567,39.96585082951023</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07F9612CBF3F14951FC3">
+		<name>assess</name>
+		<LookAt>
+			<longitude>175.7043075603223</longitude>
+			<latitude>-40.33220585523105</latitude>
+			<altitude>39.96688509734475</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>1606.641705712827</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C9F91C36343745F7428</styleUrl>
+		<Point>
+			<coordinates>175.7012732653097,-40.33330548886944,39.55828347629144</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0801DABDDE3F1495C3D7">
+		<name>assess</name>
+		<LookAt>
+			<longitude>175.6860992825794</longitude>
+			<latitude>-40.33583341552794</latitude>
+			<altitude>36.2113914863684</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>6142.35902024433</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C9F91C36343745F7428</styleUrl>
+		<Point>
+			<coordinates>175.692044351421,-40.34022307364795,39.28818450196913</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04FE3BB0F43F14964C1E">
+		<name>pollution okey</name>
+		<LookAt>
+			<longitude>175.6745581218286</longitude>
+			<latitude>-40.34644174595557</latitude>
+			<altitude>41.15849975907489</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>6137.411622595391</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0C9F91C36343745F7428</styleUrl>
+		<Point>
+			<coordinates>175.6466001645279,-40.34081811829828,36.23323761724092</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="090EDC7DA03F14989DF4">
+		<name>defforestation</name>
+		<LookAt>
+			<longitude>175.709828185195</longitude>
+			<latitude>-40.32609192353917</latitude>
+			<altitude>36.42372498384592</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>4242.364743741929</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_12925B227843745F7438</styleUrl>
+		<Point>
+			<coordinates>175.7169678761377,-40.32513372549939,36.33828973126233</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0683E84DA23F149C58DF">
+		<name>defrstn</name>
+		<LookAt>
+			<longitude>175.7667814306889</longitude>
+			<latitude>-40.31646096115073</latitude>
+			<altitude>109.6481237411146</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>459.5522752290708</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_12925B227843745F7438</styleUrl>
+		<Point>
+			<coordinates>175.7670539040418,-40.3163072489947,112.7476385606051</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E2B9599013F149D3378">
+		<name>pratts</name>
+		<LookAt>
+			<longitude>175.7714850234426</longitude>
+			<latitude>-40.32272190862125</latitude>
+			<altitude>161.5813771545072</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>472.0491268966725</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_12925B227843745F7438</styleUrl>
+		<Point>
+			<coordinates>175.7717915223585,-40.32305603783519,170.3254301870639</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06668005133F14A05231">
+		<name>sna</name>
+		<description><![CDATA[<div>major tributary&nbsp; and aquifer</div>]]></description>
+		<LookAt>
+			<longitude>175.8155058806867</longitude>
+			<latitude>-40.26987370996409</latitude>
+			<altitude>327.5271225681872</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>24375.54674755549</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_00D654385643745F744B</styleUrl>
+		<Point>
+			<coordinates>175.877610716864,-40.27500906211715,248.847095574907</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="042A571B483F16CCC7A0">
+		<name>rongomai mangaone spring</name>
+		<LookAt>
+			<longitude>175.804226350946</longitude>
+			<latitude>-40.59709295333624</latitude>
+			<altitude>176.8830154292925</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>34.99994399876123</gx:fovy>
+			<range>39031.83087196201</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0D96FE33CB43745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8440128960949,-40.6292587856911,252.2837441509496</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E364CDE6D3F1C136218">
+		<name>gravel ex</name>
+		<LookAt>
+			<longitude>175.8934952955748</longitude>
+			<latitude>-40.39978251430176</latitude>
+			<altitude>78.55495515283543</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005144</gx:fovy>
+			<range>738.72330736398</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8953740672308,-40.39978346326606,79.49044202382727</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E65E385F53F1C14A768">
+		<name>sna</name>
+		<LookAt>
+			<longitude>175.8395469325489</longitude>
+			<latitude>-40.32350281286954</latitude>
+			<altitude>130.0267185323426</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005144</gx:fovy>
+			<range>4404.24748123507</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0D96FE33CB43745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8492219471153,-40.32218599450816,83.31137665858658</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="000349C2513F1C162FE6">
+		<name>assesment</name>
+		<LookAt>
+			<longitude>175.9125604972357</longitude>
+			<latitude>-40.38899390898479</latitude>
+			<altitude>79.04472844737195</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005144</gx:fovy>
+			<range>287.3883486791238</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0D96FE33CB43745F7430</styleUrl>
+		<Point>
+			<coordinates>175.9127735027471,-40.38902132408979,79.044738123567</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0AB5CF8F033F1C16A887">
+		<name>excessive cut</name>
+		<LookAt>
+			<longitude>175.9121686702575</longitude>
+			<latitude>-40.39007239708752</latitude>
+			<altitude>78.88413923471198</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000005144</gx:fovy>
+			<range>516.4774327158375</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0D96FE33CB43745F7430</styleUrl>
+		<Point>
+			<coordinates>175.9118143892232,-40.39029973453544,79.13346808661193</coordinates>
+		</Point>
+	</Placemark>
+	<Folder id="5C0476D24D000001">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Manwatu Gorge  and Tararua catchment RPP Dataset</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<Placemark id="5C0476D24D000002">
+			<name>bridge initial assessment </name>
+			<LookAt>
+				<longitude>175.8180181477871</longitude>
+				<latitude>-40.33315485610532</latitude>
+				<altitude>71.01647180889343</altitude>
+				<heading>331.6036581959349</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>777.4678168473475</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_17BAC8943043745F7444</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="140C5BA1E6396144DB11">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<extrude>1</extrude>
+				<coordinates>175.8179029590792,-40.33273487113164,63.48084830825113</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000003">
+			<name>rockfall etc</name>
+			<LookAt>
+				<longitude>175.8184691126006</longitude>
+				<latitude>-40.33246482005101</latitude>
+				<altitude>71.47806589016848</altitude>
+				<heading>331.6034091952216</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>828.1601933798811</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_17BAC8943043745F7444</styleUrl>
+			<Point>
+				<coordinates>175.8184691126006,-40.33246482005101,71.47806589016848</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000004">
+			<name>stability assessment </name>
+			<LookAt>
+				<longitude>175.8173950473643</longitude>
+				<latitude>-40.33063031509752</latitude>
+				<altitude>89.51013113147826</altitude>
+				<heading>359.999817590863</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>976.8556185204943</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_17BAC8943043745F7444</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="1819DD398E39614433B7">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<extrude>1</extrude>
+				<coordinates>175.8180811180049,-40.33004073257767,63.69716267583451</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000005">
+			<name>further rockfall and stability assesment</name>
+			<LookAt>
+				<longitude>175.8155194422118</longitude>
+				<latitude>-40.31992892349172</latitude>
+				<altitude>54.54743745632278</altitude>
+				<heading>-0.0001874730547869269</heading>
+				<tilt>25.59234196593637</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>2718.80546069413</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_17BAC8943043745F7444</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="05CE2896F53961437E22">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<extrude>1</extrude>
+				<coordinates>175.8149660564608,-40.3173981319547,55.72606549721731</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000006">
+			<name>landslide rockfall and stability assess</name>
+			<LookAt>
+				<longitude>175.784362804119</longitude>
+				<latitude>-40.31392127473177</latitude>
+				<altitude>199.9388376576638</altitude>
+				<heading>-0.0001874487093100899</heading>
+				<tilt>25.60110693826492</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>4976.057770361658</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_17BAC8943043745F7444</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#__managed_schema">
+					<SimpleData name="1D813A4A0C396141A582">0</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<extrude>1</extrude>
+				<coordinates>175.7830318280125,-40.31217208219449,100.7172913716514</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000007">
+			<name>suspected illegal mining</name>
+			<LookAt>
+				<longitude>175.798743186435</longitude>
+				<latitude>-40.31870132937728</latitude>
+				<altitude>93.89438383141893</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>191.2431005477265</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_045AD68DA243745F7450</styleUrl>
+			<Point>
+				<coordinates>175.7992828381311,-40.31844675172617,74.77300032005213</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000008">
+			<name>illegal interferance mining</name>
+			<LookAt>
+				<longitude>175.7930172953071</longitude>
+				<latitude>-40.31698924430545</latitude>
+				<altitude>89.32355583638356</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>156.4644753244102</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0A1BE0D64343745F7454</styleUrl>
+			<Point>
+				<coordinates>175.7928190362293,-40.31713933901009,109.6674139729691</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000009">
+			<name>Untitled placemark</name>
+			<LookAt>
+				<longitude>175.7984592912267</longitude>
+				<latitude>-40.31917097172533</latitude>
+				<altitude>130.89379047881</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>468.9430040960724</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.7989377466442,-40.31896033884506,121.7730922147589</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00000A">
+			<name>illegal mining</name>
+			<LookAt>
+				<longitude>175.7913160694803</longitude>
+				<latitude>-40.31404187287318</latitude>
+				<altitude>55.29129728034969</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>546.7902096833132</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.7905118990236,-40.31389264981137,71.80108397094914</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00000B">
+			<name>google earth helping disguise the evidence?</name>
+			<LookAt>
+				<longitude>175.7847114951241</longitude>
+				<latitude>-40.3110184065546</latitude>
+				<altitude>73.91063922206926</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1620.57644928951</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.789084147489,-40.31358865412203,76.3571763092353</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00000C">
+			<name>Deforrestation and mining</name>
+			<LookAt>
+				<longitude>175.7694329181386</longitude>
+				<latitude>-40.30958016798975</latitude>
+				<altitude>116.7973753646116</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>3744.782478062552</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.7731489252438,-40.31572863176988,177.6595295738124</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00000D">
+			<name>mining activity</name>
+			<LookAt>
+				<longitude>175.8119947672387</longitude>
+				<latitude>-40.31674827148319</latitude>
+				<altitude>72.03561612119218</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>555.484405334355</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8114082129486,-40.31685103549503,92.8754774601515</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00000E">
+			<name>Mass Stockpiling of STOLEN STONES</name>
+			<LookAt>
+				<longitude>175.8319372832565</longitude>
+				<latitude>-40.33756174316163</latitude>
+				<altitude>59.75581313544983</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>726.3037298126437</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8314593561404,-40.33734960512304,63.76926469750515</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00000F">
+			<name>WILLOW INFESTATION</name>
+			<LookAt>
+				<longitude>175.83384203256</longitude>
+				<latitude>-40.3368137165716</latitude>
+				<altitude>58.99778746939</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>294.0990749097546</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8335384270858,-40.33717132824016,56.83869465622086</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000010">
+			<name>DEAD SEWAGE CONTAMINATED FROM TREATMENT PLANT</name>
+			<LookAt>
+				<longitude>175.8289121255306</longitude>
+				<latitude>-40.33878075667902</latitude>
+				<altitude>61.83310922122882</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>2468.079647280683</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8227668672768,-40.33866311280586,65.38486342701741</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000011">
+			<name>QUARRY AND ILLEGAL FLOW DIVERSION</name>
+			<LookAt>
+				<longitude>175.8259217399065</longitude>
+				<latitude>-40.34626170139231</latitude>
+				<altitude>46.19250560782908</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>2739.018737806182</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8278441608423,-40.34914415368101,43.74990955427</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000012">
+			<name>NATIVE DEFORRESTATION</name>
+			<LookAt>
+				<longitude>175.8126434827477</longitude>
+				<latitude>-40.36604237820467</latitude>
+				<altitude>75.62944802080108</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>762.564574103817</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8136190920262,-40.36626466913071,73.3073964093919</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000013">
+			<name>GRAVEL EXTRACTION FLOW DIVERSION</name>
+			<LookAt>
+				<longitude>175.8129116505125</longitude>
+				<latitude>-40.36461538216525</latitude>
+				<altitude>73.01186252794386</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>442.2543692748877</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.814028455131,-40.36515681500298,68.99398837182028</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000014">
+			<name>GRAVEL FLOW DIV</name>
+			<LookAt>
+				<longitude>175.8078509636289</longitude>
+				<latitude>-40.36360555703979</latitude>
+				<altitude>99.97890116116793</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1294.795542973297</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.812220282203,-40.36401350275991,74.63637514657746</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000015">
+			<name>ILLEGAL DUMPING AND NATIVE DEFORREST</name>
+			<LookAt>
+				<longitude>175.8078437035942</longitude>
+				<latitude>-40.36197641870888</latitude>
+				<altitude>92.13236986126397</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>114.3322467970211</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8079972214049,-40.36206360193101,87.60200491714781</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000016">
+			<name>GRAVEL FLOW DIVERSION</name>
+			<LookAt>
+				<longitude>175.8256915513728</longitude>
+				<latitude>-40.36707806191843</latitude>
+				<altitude>59.89253668923271</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1892.112038512132</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8292641872627,-40.36815109788572,60.8088030464871</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000017">
+			<name>GRAVEL</name>
+			<LookAt>
+				<longitude>175.8327111318239</longitude>
+				<latitude>-40.36661268660331</latitude>
+				<altitude>57.62547116666698</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1680.392270613229</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8343121805531,-40.36598464600777,57.27481298522697</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000018">
+			<name>FLOW DIVERSION</name>
+			<LookAt>
+				<longitude>175.8340013598296</longitude>
+				<latitude>-40.37270529013718</latitude>
+				<altitude>63.88840373456927</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>2259.715995769075</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8343662502452,-40.37327864114446,64.036694924892</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000019">
+			<name>GRAVEL</name>
+			<LookAt>
+				<longitude>175.8636525271926</longitude>
+				<latitude>-40.38675892050549</latitude>
+				<altitude>72.08463450020574</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>353.1420391828215</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8631905516775,-40.38685937962929,72.08458388550068</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00001A">
+			<name>DEFORREST</name>
+			<LookAt>
+				<longitude>175.8903858989637</longitude>
+				<latitude>-40.38475368417233</latitude>
+				<altitude>79.43166145753631</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>845.6791209215592</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8908030300652,-40.38518210006912,78.27422382544472</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00001B">
+			<name>DEFORRESTATION</name>
+			<LookAt>
+				<longitude>175.7648499451009</longitude>
+				<latitude>-40.3112581097982</latitude>
+				<altitude>78.08207917136265</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>574.4435425450501</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.7652515102778,-40.31134346050695,80.29813276692811</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00001C">
+			<name>CONES</name>
+			<LookAt>
+				<longitude>175.8176242881705</longitude>
+				<latitude>-40.33402627952456</latitude>
+				<altitude>68.36349822570885</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1018.323217797443</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8173495171359,-40.33480645775542,69.32922015057645</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00001D">
+			<name>BARRIER STEEL</name>
+			<LookAt>
+				<longitude>175.8176242881705</longitude>
+				<latitude>-40.33402627952456</latitude>
+				<altitude>68.36349822570885</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1018.323217797443</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8178634071992,-40.33286503184256,64.78663684863294</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00001E">
+			<name>SEDIMENT CONTAMINATION FROM QUARRY</name>
+			<LookAt>
+				<longitude>175.818224486755</longitude>
+				<latitude>-40.33068450889011</latitude>
+				<altitude>53.56179980149418</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1033.124896300578</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8188258297751,-40.3315399813367,65.97377654742576</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00001F">
+			<name>BOUNDARY FENCE BROKEN</name>
+			<LookAt>
+				<longitude>175.8161047365849</longitude>
+				<latitude>-40.33141573466345</latitude>
+				<altitude>87.78766669313669</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1810.88975726132</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0C2202BE2E43745F7434</styleUrl>
+			<Point>
+				<coordinates>175.8199639647355,-40.32981976788469,93.7214961720272</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000020">
+			<name>TREATMENT</name>
+			<LookAt>
+				<longitude>175.8508929549092</longitude>
+				<latitude>-40.34155455514862</latitude>
+				<altitude>60.9457516977085</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>825.3163019384374</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.8527140497672,-40.34106969190199,66.38125677669363</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000021">
+			<name>TRESPASSED FROM ANCESTRAL LANDS</name>
+			<LookAt>
+				<longitude>175.8149350213966</longitude>
+				<latitude>-40.33486375296728</latitude>
+				<altitude>61.28964339941764</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1258.008706242254</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.8152468712396,-40.33572360051215,59.99642830068442</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000022">
+			<name>BARRIERS MOVED</name>
+			<LookAt>
+				<longitude>175.8160666028863</longitude>
+				<latitude>-40.33143541488087</latitude>
+				<altitude>87.32762403129651</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1231.970712990296</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.8179326486725,-40.33052223979021,63.30082227079642</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000023">
+			<name>2017 CLOSURE BARRIER</name>
+			<description><![CDATA[<div>has been initial measure and was left smashed down for 5 yrs b4 we resurected multiple times<br></div><div><br></div>]]></description>
+			<LookAt>
+				<longitude>175.8168184850233</longitude>
+				<latitude>-40.32454590790791</latitude>
+				<altitude>51.25217090943464</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>185.0373099079479</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_1E21866EE843745F7450</styleUrl>
+			<Point>
+				<coordinates>175.8181752933325,-40.32708181590836,62.19379003378963</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000024">
+			<name>quarry needs oversight</name>
+			<LookAt>
+				<longitude>175.8208277775171</longitude>
+				<latitude>-40.3828000037284</latitude>
+				<altitude>76.10244048583765</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>611.1677997578226</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.823843609393,-40.38313991260135,75.17540376949032</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000025">
+			<name>gravel breach?</name>
+			<LookAt>
+				<longitude>175.8126423692134</longitude>
+				<latitude>-40.38822139620613</latitude>
+				<altitude>80.10851334511612</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>823.3250680222409</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.8136234099176,-40.38950365597385,79.20504197618133</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000026">
+			<name>quarrry</name>
+			<LookAt>
+				<longitude>175.7974426132781</longitude>
+				<latitude>-40.43862668869252</latitude>
+				<altitude>83.92172352288352</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1817.268974288309</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.8026418948202,-40.43814896297531,92.07357341271545</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000027">
+			<name>834 mangaone valley road </name>
+			<LookAt>
+				<longitude>175.8189855408103</longitude>
+				<latitude>-40.60192547893302</latitude>
+				<altitude>144.5471468872023</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>687.881574381172</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.8198752533729,-40.60212399680901,145.0139220984315</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000028">
+			<name>mangaone stream major tributary</name>
+			<LookAt>
+				<longitude>175.8128639533156</longitude>
+				<latitude>-40.62390245992439</latitude>
+				<altitude>207.9115421937429</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1440.770288790663</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.8156354519782,-40.62425879914374,174.5509197661565</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000029">
+			<name>?</name>
+			<LookAt>
+				<longitude>175.5268151999332</longitude>
+				<latitude>-40.57949284268437</latitude>
+				<altitude>502.2805274599195</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>23006.1207252997</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.4654596969918,-40.61380674940107,485.7305403789982</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00002A">
+			<name>very dry bed</name>
+			<LookAt>
+				<longitude>175.4829143823064</longitude>
+				<latitude>-40.61605580283529</latitude>
+				<altitude>348.1783677058807</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>559.4728993425815</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.4819679127437,-40.61693268159067,348.9039404676719</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00002B">
+			<name>damnation</name>
+			<LookAt>
+				<longitude>175.4783134155075</longitude>
+				<latitude>-40.62554790445196</latitude>
+				<altitude>359.0128651987793</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>292.4938407332957</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.4791004975588,-40.62610341560605,362.8976791010508</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00002C">
+			<name>defforestation</name>
+			<LookAt>
+				<longitude>175.5938376131228</longitude>
+				<latitude>-40.71992276220879</latitude>
+				<altitude>398.7374828753167</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>2430.645228423528</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.5925933977962,-40.72281677219581,455.589513001839</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00002D">
+			<name>turitea windfarm</name>
+			<LookAt>
+				<longitude>175.7028804173258</longitude>
+				<latitude>-40.49449583003237</latitude>
+				<altitude>254.4806428271945</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>68384.57164851017</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.6818772543617,-40.41614158787574,304.6396003269885</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00002E">
+			<name>mass biodiversity loss erosion and lime extraction</name>
+			<LookAt>
+				<longitude>175.8219213253845</longitude>
+				<latitude>-40.3334278641327</latitude>
+				<altitude>215.3064726117326</altitude>
+				<heading>331.6012204626371</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>633.6839567870629</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_08F189224443745F7449</styleUrl>
+			<Point>
+				<coordinates>175.8236905244035,-40.33325291693482,275.6276944236211</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00002F">
+			<name>2022 judderbars </name>
+			<LookAt>
+				<longitude>175.8173103206856</longitude>
+				<latitude>-40.33163758050648</latitude>
+				<altitude>63.01372450077823</altitude>
+				<heading>331.60428162069</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>121.8986436408159</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0EAB3B3DE843745F7453</styleUrl>
+			<Point>
+				<coordinates>175.8174465457849,-40.33166295455515,58.53838117722932</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000030">
+			<name>mass gravel and habitat loss from diversion</name>
+			<LookAt>
+				<longitude>175.7577359854494</longitude>
+				<latitude>-40.29943763915105</latitude>
+				<altitude>59.17410955274821</altitude>
+				<heading>331.6183973292322</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>3564.322060288978</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_17BAC8943043745F7444</styleUrl>
+			<Point>
+				<coordinates>175.7605694945304,-40.30311413343609,56.53676154483942</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000031">
+			<name>whangai range </name>
+			<description><![CDATA[<div>watershed&nbsp;</div>]]></description>
+			<LookAt>
+				<longitude>175.7752246435632</longitude>
+				<latitude>-40.30402553874776</latitude>
+				<altitude>142.7117575307431</altitude>
+				<heading>331.6092131905098</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>2671.360914804682</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_07C96F832243745F748C</styleUrl>
+			<Point>
+				<coordinates>175.7857416487342,-40.29576283519958,269.971292162736</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000032">
+			<name>whangai range</name>
+			<LookAt>
+				<longitude>175.8271362828691</longitude>
+				<latitude>-40.30909167305987</latitude>
+				<altitude>292.0439373799469</altitude>
+				<heading>331.5789508223459</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>3281.125913538854</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_009EAC7F3543745F7448</styleUrl>
+			<Point>
+				<coordinates>175.8206168209191,-40.31072496589143,340.4828407476335</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000033">
+			<name>whangai range</name>
+			<LookAt>
+				<longitude>175.8271362828691</longitude>
+				<latitude>-40.30909167305987</latitude>
+				<altitude>292.0439373799469</altitude>
+				<heading>331.5789508223459</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>3281.125913538854</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_009EAC7F3543745F7448</styleUrl>
+			<Point>
+				<coordinates>175.8216789976368,-40.31906628056456,241.6062525309515</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000034">
+			<name>massive habitat and water loss</name>
+			<LookAt>
+				<longitude>175.838928895856</longitude>
+				<latitude>-40.32762689344173</latitude>
+				<altitude>87.89631375552227</altitude>
+				<heading>331.5712961501685</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>3485.273096174933</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_009EAC7F3543745F7448</styleUrl>
+			<Point>
+				<coordinates>175.8433011500267,-40.32697568879329,83.31370040107063</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000035">
+			<name>assess</name>
+			<LookAt>
+				<longitude>175.7061692581796</longitude>
+				<latitude>-40.32445504422443</latitude>
+				<altitude>38.72994169162648</altitude>
+				<heading>331.6234518151927</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1586.699699223682</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_03C01BDEE543745F7441</styleUrl>
+			<Point>
+				<coordinates>175.7075826936772,-40.32618294710954,38.7301170967107</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000036">
+			<name>farm diverting</name>
+			<LookAt>
+				<longitude>175.7134499543196</longitude>
+				<latitude>-40.32839281542945</latitude>
+				<altitude>37.4946263212857</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1587.93497255916</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_03C01BDEE543745F7441</styleUrl>
+			<Point>
+				<coordinates>175.7190657418575,-40.3292435417567,39.96585082951023</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000037">
+			<name>assess</name>
+			<LookAt>
+				<longitude>175.7043075603223</longitude>
+				<latitude>-40.33220585523105</latitude>
+				<altitude>39.96688509734475</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>1606.641705712827</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_03C01BDEE543745F7441</styleUrl>
+			<Point>
+				<coordinates>175.7012732653097,-40.33330548886944,39.55828347629144</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000038">
+			<name>assess</name>
+			<LookAt>
+				<longitude>175.6860992825794</longitude>
+				<latitude>-40.33583341552794</latitude>
+				<altitude>36.2113914863684</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>6142.35902024433</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_03C01BDEE543745F7441</styleUrl>
+			<Point>
+				<coordinates>175.692044351421,-40.34022307364795,39.28818450196913</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000039">
+			<name>pollution okey</name>
+			<LookAt>
+				<longitude>175.6745581218286</longitude>
+				<latitude>-40.34644174595557</latitude>
+				<altitude>41.15849975907489</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>6137.411622595391</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_03C01BDEE543745F7441</styleUrl>
+			<Point>
+				<coordinates>175.6466001645279,-40.34081811829828,36.23323761724092</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00003A">
+			<name>defforestation</name>
+			<LookAt>
+				<longitude>175.709828185195</longitude>
+				<latitude>-40.32609192353917</latitude>
+				<altitude>36.42372498384592</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>4242.364743741929</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0195E3F71D43745F742F</styleUrl>
+			<Point>
+				<coordinates>175.7169678761377,-40.32513372549939,36.33828973126233</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00003B">
+			<name>defrstn</name>
+			<LookAt>
+				<longitude>175.7667814306889</longitude>
+				<latitude>-40.31646096115073</latitude>
+				<altitude>109.6481237411146</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>459.5522752290708</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0195E3F71D43745F742F</styleUrl>
+			<Point>
+				<coordinates>175.7670539040418,-40.3163072489947,112.7476385606051</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00003C">
+			<name>pratts</name>
+			<LookAt>
+				<longitude>175.7714850234426</longitude>
+				<latitude>-40.32272190862125</latitude>
+				<altitude>161.5813771545072</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>472.0491268966725</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0195E3F71D43745F742F</styleUrl>
+			<Point>
+				<coordinates>175.7717915223585,-40.32305603783519,170.3254301870639</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00003D">
+			<name>sna</name>
+			<description><![CDATA[<div>major tributary&nbsp; and aquifer</div>]]></description>
+			<LookAt>
+				<longitude>175.8155058806867</longitude>
+				<latitude>-40.26987370996409</latitude>
+				<altitude>327.5271225681872</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>24375.54674755549</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_1EB62AA56F43745F748C</styleUrl>
+			<Point>
+				<coordinates>175.877610716864,-40.27500906211715,248.847095574907</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00003E">
+			<name>rongomai mangaone spring</name>
+			<LookAt>
+				<longitude>175.804226350946</longitude>
+				<latitude>-40.59709295333624</latitude>
+				<altitude>176.8830154292925</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>39031.83087196201</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.8440128960949,-40.6292587856911,252.2837441509496</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D00003F">
+			<name>gravel ex</name>
+			<LookAt>
+				<longitude>175.8934952955748</longitude>
+				<latitude>-40.39978251430176</latitude>
+				<altitude>78.55495515283543</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>738.72330736398</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.8953740672308,-40.39978346326606,79.49044202382727</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000040">
+			<name>sna</name>
+			<LookAt>
+				<longitude>175.8395469325489</longitude>
+				<latitude>-40.32350281286954</latitude>
+				<altitude>130.0267185323426</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>4404.24748123507</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.8492219471153,-40.32218599450816,83.31137665858658</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000041">
+			<name>assesment</name>
+			<LookAt>
+				<longitude>175.9125604972357</longitude>
+				<latitude>-40.38899390898479</latitude>
+				<altitude>79.04472844737195</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>287.3883486791238</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.9127735027471,-40.38902132408979,79.044738123567</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5C0476D24D000042">
+			<name>excessive cut</name>
+			<LookAt>
+				<longitude>175.9121686702575</longitude>
+				<latitude>-40.39007239708752</latitude>
+				<altitude>78.88413923471198</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>516.4774327158375</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_031B4A855043745F7436</styleUrl>
+			<Point>
+				<coordinates>175.9118143892232,-40.39029973453544,79.13346808661193</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Placemark id="044F05A70B3F2BE83121">
+		<name>FLOW DIVERSION</name>
+		<LookAt>
+			<longitude>175.8056373858319</longitude>
+			<latitude>-40.36603373146293</latitude>
+			<altitude>104.7620547882357</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>3563.258115767967</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8238629248854,-40.36935704098251,64.4488463910746</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0784FAA7693F2BF1074E">
+		<name>Untitled placemark</name>
+		<LookAt>
+			<longitude>175.4792371533093</longitude>
+			<latitude>-40.1281258400989</latitude>
+			<altitude>106.3634260423136</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>2828.84417309775</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.4790432212289,-40.13036852326213,98.51356624448601</coordinates>
+		</Point>
+	</Placemark>
+	<GroundOverlay id="09FB6278CA3F55940BB4">
+		<name>Elevation contours (40m intervals)</name>
+		<LookAt>
+			<longitude>-105</longitude>
+			<latitude>44</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>10000000</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<drawOrder>1</drawOrder>
+		<Icon>
+			<href>data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==</href>
+		</Icon>
+		<LatLonBox>
+			<north>85</north>
+			<south>-85</south>
+			<east>180</east>
+			<west>-180</west>
+		</LatLonBox>
+		<gx:MapTilePyramid>
+			<Link>
+				<href>files/earthdatalayer:0:CAESJGQzZTA5MDdjLTIzYWYtNGNiZS04ZmQyLTZlOWRlNmQ4N2Q3NA</href>
+			</Link>
+			<gx:minLevel>0</gx:minLevel>
+			<gx:maxLevel>22</gx:maxLevel>
+		</gx:MapTilePyramid>
+	</GroundOverlay>
+	<Placemark id="06A9C8CB123F559608A0">
+		<name>Untitled placemark</name>
+		<LookAt>
+			<longitude>175.8273112143613</longitude>
+			<latitude>-40.33480728569457</latitude>
+			<altitude>192.7945356724717</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000000184</gx:fovy>
+			<range>437.4015362313366</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8284651730199,-40.33427424890991,203.069972637326</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03D91D2C133F55961824">
+		<name>Untitled placemark</name>
+		<LookAt>
+			<longitude>175.8273112143613</longitude>
+			<latitude>-40.33480728569457</latitude>
+			<altitude>192.7945356724717</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000000184</gx:fovy>
+			<range>437.4015362313366</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.828125741312,-40.33435668527267,202.9060691581052</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07DFDC96333F559626C8">
+		<name>Untitled placemark</name>
+		<LookAt>
+			<longitude>175.8273112143613</longitude>
+			<latitude>-40.33480728569457</latitude>
+			<altitude>192.7945356724717</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000000184</gx:fovy>
+			<range>437.4015362313366</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8285285885628,-40.33448282306134,201.3667904946613</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0B1E32BFC03F55963BBC">
+		<name>spring2</name>
+		<LookAt>
+			<longitude>175.8273112143613</longitude>
+			<latitude>-40.33480728569457</latitude>
+			<altitude>192.7945356724717</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000000184</gx:fovy>
+			<range>437.4015362313366</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8273112143627,-40.33499235242317,189.0011738916455</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D275837D33F55966EC0">
+		<name>spring</name>
+		<LookAt>
+			<longitude>175.8277971607279</longitude>
+			<latitude>-40.3348698811733</latitude>
+			<altitude>198.7576526313012</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30.00000000000184</gx:fovy>
+			<range>184.0943988107938</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_14319B918543745F7430</styleUrl>
+		<Point>
+			<coordinates>175.8275729641125,-40.33477142433529,198.3813945169266</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0C6BE2D2633F5598D78C">
+		<name>Woodville, Manawatū-Whanganui Region</name>
+		<Camera>
+			<gx:ViewerOptions>
+				<gx:option name="streetview"></gx:option>
+				<gx:streetViewPanoId>CNvwAAMZSGGzT0cwNsJLMA</gx:streetViewPanoId>
+				<gx:streetViewDate>2025</gx:streetViewDate>
+			</gx:ViewerOptions>
+			<longitude>175.8184933969174</longitude>
+			<latitude>-40.33648592027157</latitude>
+			<altitude>83.7590801735593</altitude>
+			<heading>300.9617635474912</heading>
+			<tilt>98.0306929264262</tilt>
+			<roll>0</roll>
+			<gx:fovy>59.99999999999999</gx:fovy>
+			<altitudeMode>absolute</altitudeMode>
+		</Camera>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.8184933969174,-40.33648592027157,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EAD54DD5A3F55999AEE">
+		<name>Woodville, Manawatū-Whanganui Region</name>
+		<Camera>
+			<gx:ViewerOptions>
+				<gx:option name="streetview"></gx:option>
+				<gx:streetViewPanoId>TxZrT4m2lzFT1CP2f3Mo3A</gx:streetViewPanoId>
+				<gx:streetViewDate>2025</gx:streetViewDate>
+			</gx:ViewerOptions>
+			<longitude>175.817419189415</longitude>
+			<latitude>-40.33484476860488</latitude>
+			<altitude>86.26760864257811</altitude>
+			<heading>334.4995306373478</heading>
+			<tilt>97.85200029876844</tilt>
+			<roll>0</roll>
+			<gx:fovy>59.99999999999999</gx:fovy>
+			<altitudeMode>absolute</altitudeMode>
+		</Camera>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.817419189415,-40.33484476860488,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="010825F17F3F559AD7B4">
+		<name>Manawatū-Whanganui Region</name>
+		<Camera>
+			<gx:ViewerOptions>
+				<gx:option name="streetview"></gx:option>
+				<gx:streetViewPanoId>_Xg7S-VwO132iGVgIt6tmQ</gx:streetViewPanoId>
+				<gx:streetViewDate>2025</gx:streetViewDate>
+			</gx:ViewerOptions>
+			<longitude>175.8178837755237</longitude>
+			<latitude>-40.33308823206816</latitude>
+			<altitude>83.92434692382812</altitude>
+			<heading>335.4218162870997</heading>
+			<tilt>97.85200029876849</tilt>
+			<roll>0</roll>
+			<gx:fovy>59.99999999999999</gx:fovy>
+			<altitudeMode>absolute</altitudeMode>
+		</Camera>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.8178837755237,-40.33308823206816,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02A9B76E1B3F559AF071">
+		<name>Manawatū-Whanganui Region</name>
+		<Camera>
+			<gx:ViewerOptions>
+				<gx:option name="streetview"></gx:option>
+				<gx:streetViewPanoId>mKCKmFbloOrl83AlgVR1SQ</gx:streetViewPanoId>
+				<gx:streetViewDate>2015-05</gx:streetViewDate>
+			</gx:ViewerOptions>
+			<longitude>175.8179162846754</longitude>
+			<latitude>-40.33308862755693</latitude>
+			<altitude>84.69274139404297</altitude>
+			<heading>335.4218162870997</heading>
+			<tilt>97.85200029876849</tilt>
+			<roll>0</roll>
+			<gx:fovy>59.99999999999999</gx:fovy>
+			<altitudeMode>absolute</altitudeMode>
+		</Camera>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.8179162846754,-40.33308862755693,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02FDC1E8103F559BA544">
+		<name>Ballance, Manawatū-Whanganui Region</name>
+		<Camera>
+			<gx:ViewerOptions>
+				<gx:option name="streetview"></gx:option>
+				<gx:streetViewPanoId>9XrKiwAkvHY0HovW2GsFLw</gx:streetViewPanoId>
+				<gx:streetViewDate>2015-04</gx:streetViewDate>
+			</gx:ViewerOptions>
+			<longitude>175.8174334904448</longitude>
+			<latitude>-40.33153899233555</latitude>
+			<altitude>84.93428039550781</altitude>
+			<heading>4.647769100162938</heading>
+			<tilt>97.85200029876849</tilt>
+			<roll>0</roll>
+			<gx:fovy>59.99999999999999</gx:fovy>
+			<altitudeMode>absolute</altitudeMode>
+		</Camera>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.8174334904448,-40.33153899233555,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0BAEC5C5013F559FB31E">
+		<name>Ballance, Manawatū-Whanganui Region</name>
+		<Camera>
+			<gx:ViewerOptions>
+				<gx:option name="streetview"></gx:option>
+				<gx:streetViewPanoId>vjmwAwN_5ZZOXJ7WRLLpwA</gx:streetViewPanoId>
+				<gx:streetViewDate>2015-05</gx:streetViewDate>
+			</gx:ViewerOptions>
+			<longitude>175.8183706292245</longitude>
+			<latitude>-40.3281822087021</latitude>
+			<altitude>86.60198211669922</altitude>
+			<heading>85.33218495034448</heading>
+			<tilt>108.0412009968629</tilt>
+			<roll>0</roll>
+			<gx:fovy>60.47298209067418</gx:fovy>
+			<altitudeMode>absolute</altitudeMode>
+		</Camera>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.8183706292245,-40.3281822087021,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0123E1C5EA3F55A09C89">
+		<name>Ballance, Manawatū-Whanganui Region</name>
+		<Camera>
+			<gx:ViewerOptions>
+				<gx:option name="streetview"></gx:option>
+				<gx:streetViewPanoId>xzxlQyUkyYDXdyOv3HfCUg</gx:streetViewPanoId>
+				<gx:streetViewDate>2015-05</gx:streetViewDate>
+			</gx:ViewerOptions>
+			<longitude>175.8183570317667</longitude>
+			<latitude>-40.32853784214741</latitude>
+			<altitude>86.32942199707031</altitude>
+			<heading>5.827600376062246</heading>
+			<tilt>94.85169060876015</tilt>
+			<roll>0</roll>
+			<gx:fovy>60.00000029003186</gx:fovy>
+			<altitudeMode>absolute</altitudeMode>
+		</Camera>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.8183570317667,-40.32853784214741,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="020C2FA02B3F55A23FA1">
+		<name>Ballance, Manawatū-Whanganui Region</name>
+		<Camera>
+			<gx:ViewerOptions>
+				<gx:option name="streetview"></gx:option>
+				<gx:streetViewPanoId>P9dl0U_JG_flxXD5arirow</gx:streetViewPanoId>
+				<gx:streetViewDate>2015-05</gx:streetViewDate>
+			</gx:ViewerOptions>
+			<longitude>175.817202876096</longitude>
+			<latitude>-40.32592811514756</latitude>
+			<altitude>88.69899749774031</altitude>
+			<heading>3.359801500974258</heading>
+			<tilt>99.9858997459981</tilt>
+			<roll>0</roll>
+			<gx:fovy>36.87258438425897</gx:fovy>
+			<altitudeMode>absolute</altitudeMode>
+		</Camera>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.817202876096,-40.32592811514756,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="06B2A77EE23F55A487D1">
+		<name>Ballance, Manawatū-Whanganui Region</name>
+		<Camera>
+			<gx:ViewerOptions>
+				<gx:option name="streetview"></gx:option>
+				<gx:streetViewPanoId>ntxdT8MGsiIG2YfiDk4ITQ</gx:streetViewPanoId>
+				<gx:streetViewDate>2015-05</gx:streetViewDate>
+			</gx:ViewerOptions>
+			<longitude>175.8146808221491</longitude>
+			<latitude>-40.31930138833559</latitude>
+			<altitude>89.83546447753906</altitude>
+			<heading>340.1558444431058</heading>
+			<tilt>95.27732788016273</tilt>
+			<roll>0</roll>
+			<gx:fovy>59.99999999999999</gx:fovy>
+			<altitudeMode>absolute</altitudeMode>
+		</Camera>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.8146808221491,-40.31930138833559,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D7853B86F3F55A54D58">
+		<name>Ballance, Manawatū-Whanganui Region</name>
+		<Camera>
+			<gx:ViewerOptions>
+				<gx:option name="streetview"></gx:option>
+				<gx:streetViewPanoId>jhCD1b89pYPNshA6qdHqgw</gx:streetViewPanoId>
+				<gx:streetViewDate>2015-05</gx:streetViewDate>
+			</gx:ViewerOptions>
+			<longitude>175.8127187849164</longitude>
+			<latitude>-40.31656019865037</latitude>
+			<altitude>87.34315490722656</altitude>
+			<heading>339.9654460021507</heading>
+			<tilt>99.38324796227941</tilt>
+			<roll>0</roll>
+			<gx:fovy>41.34210409375309</gx:fovy>
+			<altitudeMode>absolute</altitudeMode>
+		</Camera>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.8127187849164,-40.31656019865037,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EA4D0C5283F55A598B4">
+		<name>Ballance, Manawatū-Whanganui Region</name>
+		<Camera>
+			<gx:ViewerOptions>
+				<gx:option name="streetview"></gx:option>
+				<gx:streetViewPanoId>zw3KJrq6VVh9bQwrljvRfA</gx:streetViewPanoId>
+				<gx:streetViewDate>2015-05</gx:streetViewDate>
+			</gx:ViewerOptions>
+			<longitude>175.8123981933413</longitude>
+			<latitude>-40.31650865324639</latitude>
+			<altitude>87.2842864997106</altitude>
+			<heading>250.2259110298787</heading>
+			<tilt>91.39789216031876</tilt>
+			<roll>0</roll>
+			<gx:fovy>90</gx:fovy>
+			<altitudeMode>absolute</altitudeMode>
+		</Camera>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>175.8123981933413,-40.31650865324639,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="05F2C4BAB73F5E1DD45E">
+		<name>pallethouse</name>
+		<LookAt>
+			<longitude>175.6290778653939</longitude>
+			<latitude>-40.37559538495321</latitude>
+			<altitude>28.26196483690338</altitude>
+			<heading>340.0373230864124</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>307.0470553712948</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1E0E65274043745F7448</styleUrl>
+		<Point>
+			<coordinates>175.6298543828397,-40.37526557238617,46.20205406436786</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0D3D88130F3FD601416C">
+		<name>course altered 2023</name>
+		<LookAt>
+			<longitude>175.8202720750449</longitude>
+			<latitude>-40.36297275415979</latitude>
+			<altitude>58.0023979131925</altitude>
+			<heading>-91.06709994042495</heading>
+			<tilt>1.950629431218675</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>4074.580433189403</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_03633D4C1343745F7437</styleUrl>
+		<Point>
+			<coordinates>175.8195195858472,-40.36662219334641,66.19754638651061</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0BE2F0894B405117EC48">
+		<name>sediment disposal</name>
+		<LookAt>
+			<longitude>175.5819189692596</longitude>
+			<latitude>-40.37274765518655</latitude>
+			<altitude>21.49645523230067</altitude>
+			<heading>-158.2176159357779</heading>
+			<tilt>5.94384989383121</tilt>
+			<gx:fovy>34.99999990140224</gx:fovy>
+			<range>2990.986314282927</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1E0E65274043745F7448</styleUrl>
+		<Point>
+			<coordinates>175.5707195689726,-40.36963154715857,21.50144921134495</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="02B869691040511BC897">
+		<name>gravel ex</name>
+		<LookAt>
+			<longitude>175.5823835585753</longitude>
+			<latitude>-40.39637297784954</latitude>
+			<altitude>21.08451339862029</altitude>
+			<heading>-158.2170257178057</heading>
+			<tilt>5.941509297669515</tilt>
+			<gx:fovy>34.99999990140224</gx:fovy>
+			<range>476.4956566234468</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_1E0E65274043745F7448</styleUrl>
+		<Point>
+			<coordinates>175.5823623777984,-40.39553220642638,22.34833955600203</coordinates>
+		</Point>
+	</Placemark>
+	<GroundOverlay id="024462C33F43746233D0">
+		<name>Agricultural landscape understanding</name>
+		<LookAt>
+			<longitude>82.78</longitude>
+			<latitude>21.92</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>10000000</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<drawOrder>2</drawOrder>
+		<Icon>
+			<href>data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==</href>
+		</Icon>
+		<LatLonBox>
+			<north>85</north>
+			<south>-85</south>
+			<east>180</east>
+			<west>-180</west>
+		</LatLonBox>
+		<gx:MapTilePyramid>
+			<Link>
+				<href>files/earthdatalayer:0:CAESJDcxN2Q1MTY5LTlhMDYtNDQ2MS1iZjNlLTBjMjQ5NjNmZTZkYw</href>
+			</Link>
+			<gx:minLevel>0</gx:minLevel>
+			<gx:maxLevel>22</gx:maxLevel>
+		</gx:MapTilePyramid>
+	</GroundOverlay>
+	<GroundOverlay id="1B9987ABA143746233D0">
+		<name>Surface water</name>
+		<LookAt>
+			<longitude>-105</longitude>
+			<latitude>44</latitude>
+			<altitude>0</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>30</gx:fovy>
+			<range>10000000</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_244479C46043745F7430</styleUrl>
+		<drawOrder>3</drawOrder>
+		<Icon>
+			<href>data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==</href>
+		</Icon>
+		<LatLonBox>
+			<north>85</north>
+			<south>-85</south>
+			<east>180</east>
+			<west>-180</west>
+		</LatLonBox>
+		<gx:MapTilePyramid>
+			<Link>
+				<href>files/earthdatalayer:0:CAESJGQwODY4NzZlLTgzZmYtNGUxYS1iNTdiLTM2N2NkOGIzYzVhYQ</href>
+			</Link>
+			<gx:minLevel>3</gx:minLevel>
+			<gx:maxLevel>13</gx:maxLevel>
+		</gx:MapTilePyramid>
+	</GroundOverlay>
+</Document>
+</kml>
