@@ -1,164 +1,81 @@
-# manawatugorge
-Manawatu GoHistory, photography, biodiversity records, native bush, corporations, councils and crown failures, discrepancies between regional and district, iwi/hapu planning/boundarys. Contributions welcome — local knowledge, photos, maps, and appreciated. 🌿 Preserving one of the North Island’s natural treasures.
-Manawatū Gorge (Te Āpiti) – Kaitiaki, Restoration & Cultural Protection
-The Māori Marine Whenua Hauora Resource Research and Development Foundation is a Palmerston North-based Māori organisation dedicated to the protection, restoration, and hauora (health and wellbeing) of whenua, wai, and taiao. We are actively exercising rangatiratanga and kaitiaki responsibilities in the Manawatū Gorge / Te Āpiti.
-This GitHub repository serves as an open hub for our ongoing work in the gorge — documenting, mapping, and sharing knowledge to support environmental restoration, cultural recognition, and community engagement.
-Our work in Te Āpiti includes:
+# Manawatū Gorge — Public Evidence, History and Accountability Archive
 
-Rāhui and Protection: Declaring temporary rāhui to safeguard waterways, native forests, and endangered species while Crown agencies engage meaningfully with Māori.
-Ecological Restoration: Riparian planting, willow control, native revegetation projects, biodiversity monitoring, and habitat enhancement along the Manawatū River and surrounding whenua.
-Cultural & Legal Initiatives: Application to the Māori Land Court under Section 338 of Te Ture Whenua Māori Act 1993 to designate the gorge and surrounding lands as a Māori Reservation, recognising its status as a sacred ancestral taonga.
-Research & Monitoring: Data collection on environmental health, species observations, water quality, and cultural indicators of mauri.
-Community & Education: Supporting restoration volunteers, sharing mātauranga Māori, and promoting respectful access to this culturally and ecologically significant landscape.
+**The Māori Marine Whenua Hauora Resource Research and Development Foundation**  
+**Registered charity: CC62386**  
+**Project period documented: 2017–present**
 
-Repository Contents:
+This repository is a developing public archive for the Manawatū Gorge, the Manawatū River and connected catchment, and the wider Manawatū, Tararua and Ruahine landscapes.
 
-Field data, GPX tracks, and monitoring records
-Restoration project documentation and planting plans
-Historical and cultural resources
-Maps and geospatial information
-Reports, photos, and visual archives
-Open tools and resources for kaitiaki and researchers
+The Foundation's kaupapa includes environmental protection and restoration, cultural preservation and knowledge, research and development, community wellbeing, education and public awareness, and protection of natural resources through community-led initiatives.
 
-We invite contributions from whānau, researchers, volunteers, and supporters who align with our kaupapa. Local knowledge, data, photos, and restoration insights are warmly welcomed.
-🌿 Exercising kaitiakitanga | Healing whenua | Protecting taonga for future generations.
-Contact: Fraser Howard (Kaiwhakahaere) for enquiries or to get involved in monitoring and hands-on restoration.
-All work is guided by tikanga Māori and a commitment to whenua, wai, and hauora taiao.
+## Start here
 
-https://github.com/user-attachments/assets/58757e67-ba0d-48ea-ac55-3390fdba5d81
+- **[Consolidated project history and evidence framework](project-history.html)** — kaupapa, people, sites, chronology, environmental concerns, historical research, legal objectives and proposed governance pathways.
+- **[Wai 863 historical research](wai-863.html)** — the Waitangi Tribunal's Wairarapa ki Tararua report, relevant passages, findings and research questions.
+- **[Key emails and agency correspondence](correspondence.html)** — an index of important Gmail threads, official information requests, agency acknowledgements and responses.
+- **[Main public website](https://wyatttaniwha.github.io/manawatugorge/)** — public-facing project overview and navigation.
 
-<img width="1280" height="720" alt="videoframe_30097" src="https://github.com/user-attachments/assets/a92f601f-0aec-4f4f-afae-5b970e5c8388" />
-<img width="1280" height="720" alt="videoframe_53944" src="https://github.com/user-attachments/assets/2b00351e-7859-4382-a8cf-541f2ddd1b60" />
-<img width="1280" height="720" alt="videoframe_69462" src="https://github.com/user-attachments/assets/d42bb4be-3832-47c2-88da-35a0e1a25cb0" />
-<img width="1280" height="720" alt="videoframe_125589" src="https://github.com/user-attachments/assets/7d6c2bf9-0dff-4037-ab10-4ce3d4b09ed7" />
-<img width="1280" height="720" alt="videoframe_133229" src="https://github.com/user-attachments/assets/0632161d-1fa9-4db4-b05a-641dce3929a4" />
-<img width="1280" height="720" alt="videoframe_284142" src="https://github.com/user-attachments/assets/d07a817f-0bb1-456e-accd-1a4cd425755b" />
-<img width="960" height="540" alt="videoframe_6010" src="https://github.com/user-attachments/assets/eba2394c-7d9a-4aec-8fb4-7653d23b30bc" />
-# Te Awa Tupua o Manawatū Gorge
+## Scope of the archive
 
-**Declaration of Recognition, Kaitiakitanga, and Governance Framework**
+The archive records and investigates:
 
-**Living Entity | Kaitiakitanga-Led | Pathway to Statutory Recognition**
+- Gravel extraction, quarrying, riverbed change and consent/compliance history, with priority attention to concerns raised from 2017 onward.
+- The Gorge road closure, former highway corridor, abandonment/neglect concerns, railway corridor, spoil and ballast, and Te Ahu a Turanga highway project effects.
+- Environmental conditions across the Manawatū River catchment and the Tararua and Ruahine ranges.
+- Native bush clearance, destruction and disposal, including incident location, dates, evidence, responsible authorities and outcomes.
+- Water quality, sewage and discharge concerns, riparian condition, groundwater/aquifer questions, biodiversity and taonga species.
+- Native plant propagation and planting, restoration hours and expenses, plant survival, vandalism or destruction of plantings and project signage.
+- Historical land purchases, reserves, public works acquisition, Māori Land Court records, survey plans, cemeteries, pā, mahinga kai and wāhi tapu.
+- Council, regional council, DOC, Waka Kotahi/NZTA and other agency decisions, correspondence and responses.
 
----
+## Foundation and project contributors
 
-## He Kupu Whakatai | Preamble
+- **Fraser William Howard** — project lead; independent researcher, community organiser and environmental advocate; reports kaitiaki and restoration work in the Gorge from 2017 onward.
+- **Wade Robin Karipa** — Kaitiaki Matua / cultural-historical advisor.
+- **Aung Aung** — trustee/secretary and international liaison.
 
-**Ko te awa ko au, ko au ko te awa.**  
-**Pirikahu e rere ana – te kaitiaki o ngā maunga, ngā awa, ngā whenua.**
+The **Riparian Brotherhood** is a community kaupapa associated with protecting, preserving and restoring the Gorge, its historical and indigenous significance and endangered species.
 
-Te Awa Tupua o Manawatū Gorge (Te Āpiti) is a living, indivisible ancestral entity. It encompasses its waters, riverbed, steep forested ranges, biodiversity, unique geological formations, mauri, wāhi tapu, and the whakapapa connections of tangata whenua.
+These descriptions record project roles and accounts. Formal office, meeting attendance, work performed and valuations should be supported by the relevant organisational and contemporaneous records.
 
-This declaration is grounded in the 2022 **Te Āpiti Masterplan**, on-ground restoration efforts by the Riparian Brotherhood, cultural kōrero, and the historical context from Waitangi Tribunal reports (Wairarapa ki Tararua). It honours connections of Rangitāne, Ngāti Kahungunu ki Tāmaki nui-ā-Rua, Taranaki, Ngā Rauru, and other iwi/hapū with longstanding ties to this rohe.
+## Evidence standard
 
-Te Āpiti is not infrastructure or Crown land. It is a taonga tuku iho — a living ancestor with its own life force, rights, and responsibilities. Its mauri must be protected and restored — **ki uta ki tai**.
+This is a research and accountability archive, not a court judgment or a regulator's finding. Each entry should distinguish:
 
----
+1. Official findings and primary records.
+2. Correspondence showing a concern was raised, information requested or a response received.
+3. Attributed first-hand observations and field records.
+4. Research leads requiring primary-source verification.
+5. Proposals for legal, governance, restoration or monitoring arrangements.
+6. Allegations and unresolved matters requiring corroboration.
 
-## 2. Recognition of Te Awa Tupua
+A complaint does not prove a breach. An acknowledgement does not mean the agency accepts the complaint. A proposal does not create a legal status. Named individuals or organisations must not be described as having committed misconduct without supporting evidence and appropriate attribution.
 
-Te Awa Tupua o Manawatū Gorge is recognised as a **legal and living entity** with all the rights, powers, duties, and responsibilities of a person. This includes the right to exist, flourish, be protected in its entirety, and have its wellbeing considered in all decisions.
+## Important corrections and publication rules
 
-This declaration supports full statutory recognition consistent with **Te Awa Tupua (Whanganui River)** and **Te Kāhui Tupua (Taranaki Maunga)** precedents.
+- The correct charity number is **CC62386**.
+- Use **Manawatū Gorge** as the project's geographic name. Do not substitute “Te Āpiti” in the project's public-facing identity.
+- Fraser Howard has expressly stated that he is **not Rangitāne**; he has described Ngā Rauru Kītahi, Taranaki and Waitōtara connections. Do not assign iwi identity to anyone without their own confirmation.
+- The Foundation's charitable beneficiaries must **not** be described as iwi. Iwi and hapū may be relevant rights-holders, knowledge holders, partners or parties for engagement, but are not to be labelled beneficiaries contrary to the Foundation's instruction.
+- Cultural biodiversity elements, historical sites, wāhi tapu and other sensitive knowledge require careful handling. Do not publish precise sensitive locations or confidential mātauranga without authority.
+- Proposals for natural-entity recognition, Māori reservation status, Whāngai Mokopuna structures or kaitiaki authorities must be labelled as proposals unless and until legally established.
 
----
+## Legal accountability objective
 
-## 3. Foundational Principles
+The stated primary objective is a **formal investigation and accountability for council and agency decisions**. The archive is intended to preserve evidence, establish a chronology, identify decision-makers and applicable duties, document environmental and cultural effects, quantify restoration work and losses where supportable, and assess appropriate remedies after the evidence and legal basis are established.
 
-- Tikanga Māori and mātauranga Māori as living law  
-- Whakapapa, whanaungatanga, and ahi kā  
-- Kaitiakitanga and mana whakahaere  
-- Mana motuhake and tino rangatiratanga  
-- Te Tiriti o Waitangi principles (partnership, active protection, participation)  
-- He Whakaputanga o te Rangatiratanga o Nu Tireni 1835  
-- Intergenerational justice and mauri protection  
-- UNDRIP  
+## Key research sources
 
----
+- Waitangi Tribunal, *The Wairarapa ki Tararua Report* (Wai 863, 2010), three volumes.
+- Parsons and Ropiha, *Rangitāne o Tamaki Nui a Rua: Traditional History Report* (2003), Wai 863 A68 — commissioned research, not a Tribunal finding.
+- Māori Land Court, LINZ, Archives New Zealand, New Zealand Gazette, Heritage New Zealand Pouhere Taonga / NZ Archaeological Association records, council and regional council files, DOC and Waka Kotahi/NZTA records.
+- Manawatū River Leaders' Accord and relevant district/regional plans, consents, monitoring and environmental reports.
 
-## 4. Purpose
+## Contribute
 
-To:
-1. Protect and restore the ecological, cultural, spiritual, and physical integrity of Te Āpiti.  
-2. Affirm primary kaitiakitanga leadership.  
-3. Ensure meaningful mana whenua participation in all decisions, especially the former SH3 corridor.  
-4. Advance statutory legal personhood and co-governance.  
-5. Drive monitoring (kōura, tuna, mauri), pest control, native planting, and education.  
-6. Assert standing in road-stopping, land transition, and infrastructure processes.
+Local knowledge, photographs, maps, field records, historical documents and restoration information are welcome where they can be shared lawfully and with appropriate permissions. Please include dates, locations, source details and the name of the person who recorded the information. Sensitive cultural and personal material should be provided privately rather than uploaded publicly.
 
 ---
 
-## 5. Governance Framework
-
-The **Māori Marine Whenua Hauora Resource Research and Development Foundation** (operating through Whangaimokopuna Inc. / Riparian Brotherhood) is proposed as the primary kaitiaki governance body.
-
-**Representation:**
-- Whangaimokopuna-appointed lead (**Wade Robin Karipa** – initial representative)
-- Participation of connected iwi and hapū (Rangitāne, Ngāti Kahungunu, and others)
-- Collaborative engagement with Crown agencies, Horizons Regional Council, DOC, and local authorities
-
-All decisions must prioritise the indivisible mauri and wellbeing of Te Awa Tupua.
-
----
-
-## 6. Operational Priorities (aligned with Te Āpiti Masterplan)
-
-- Routine kaitiaki monitoring programme (cultural + scientific, including tau kōura)
-- Restoration of the old Gorge Road corridor as a living shared path
-- Pest control and native riparian planting (ki uta ki tai)
-- Protection and embodiment of wāhi tapu, including Te Ahu a Turanga rock
-- Biodiversity enhancement and species recovery (kōura, tuna, native birds)
-- Education as an outdoor classroom grounded in mātauranga Māori
-
----
-
-## 7. Road Corridor and Land Status
-
-Formal standing is asserted in all processes relating to the former State Highway 3 corridor (closed 2017), including road stopping, land reclassification, and future management. The corridor must return to nature under kaitiakitanga guidance.
-
----
-
-## 8. Implementation Pathway
-
-1. Immediate engagement with iwi, TAMGGG, Horizons, DOC, and Waka Kotahi.
-2. Secure funding for monitoring and restoration (e.g., Kanorau Koiora Taketake).
-3. Negotiate co-governance and statutory recognition.
-4. Deliver a minimum 10-year ki uta ki tai restoration programme.
-
----
-
-## 9. Notice
-
-This declaration serves as formal notice of intent to participate fully in all matters affecting Te Awa Tupua o Manawatū Gorge.
-
----
-
-**Issued under the authority of**  
-**Māori Marine Whenua Hauora Resource Research and Development Foundation**  
-Operating through Whangaimokopuna Inc. / Riparian Brotherhood
-
-**Kaitiaki Representatives:**  
-- Wade Robin Karipa – Kaitiaki Framework Lead  
-- Fraser William Howard – Project & Technical Lead  
-
-**Contact:**  
-carboncredentials22@gmail.com  
-022 653 8234
-
-**Date:** May 2026 (updated)
-
----
-
-**Supporting Documents** (in repository):
-- Te Āpiti Masterplan 2022 – Key Excerpts
-- He Tuku Tohe Report
-- Environmental Monitoring Proposal
-- Images & Video Evidence of Te Āpiti
-
----
-
-**Kia kaha, kia maia, kia manawanui.**  
-We are the river. We are the memory. We have not yet died.
-
-**Pirikahu flies over all of it.**
-
+**The Māori Marine Whenua Hauora Resource Research and Development Foundation · CC62386**  
+**Manawatū Gorge · Evidence, protection and accountability**
