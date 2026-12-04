@@ -4,12 +4,13 @@
 **Registered charity: CC62386**  
 **Project period documented: 2017–present**
 
-This repository is a developing public archive for the Manawatū Gorge, the Manawatū River and connected catchment, and the wider Manawatū, Tararua and Ruahine landscapes.
+This repository is a developing public archive for the Manawatū Gorge, the Manawatū River and connected catchment, and the wider Manawatū, Tararua and Ruahine landscapes. The supplied RPP KML is intended as an open community guide that people can add to; see the [contribution guide](catchment-guide.html).
 
 The Foundation's kaupapa includes environmental protection and restoration, cultural preservation and knowledge, research and development, community wellbeing, education and public awareness, and protection of natural resources through community-led initiatives.
 
 ## Start here
 
+- **[Community catchment guide](catchment-guide.html)** — how to add locations, observations, photographs and supporting records to the RPP dataset.
 - **[Consolidated project history and evidence framework](project-history.html)** — kaupapa, people, sites, chronology, environmental concerns, historical research, legal objectives and proposed governance pathways.
 - **[Wai 863 historical research](wai-863.html)** — the Waitangi Tribunal's Wairarapa ki Tararua report, relevant passages, findings and research questions.
 - **[Key emails and agency correspondence](correspondence.html)** — an index of important Gmail threads, official information requests, agency acknowledgements and responses.
