@@ -54,7 +54,7 @@ A complaint does not prove a breach. An acknowledgement does not mean the agency
 ## Important corrections and publication rules
 
 - The correct charity number is **CC62386**.
-- Use **Manawatū Gorge** as the project's geographic name. Do not substitute “Te Āpiti” in the project's public-facing identity.
+- Use **Manawatū Gorge** consistently as the project’s geographic name.
 - Fraser Howard has expressly stated that he is **not Rangitāne**; he has described Ngā Rauru Kītahi, Taranaki and Waitōtara connections. Do not assign iwi identity to anyone without their own confirmation.
 - The Foundation's charitable beneficiaries must **not** be described as iwi. Iwi and hapū may be relevant rights-holders, knowledge holders, partners or parties for engagement, but are not to be labelled beneficiaries contrary to the Foundation's instruction.
 - Cultural biodiversity elements, historical sites, wāhi tapu and other sensitive knowledge require careful handling. Do not publish precise sensitive locations or confidential mātauranga without authority.
